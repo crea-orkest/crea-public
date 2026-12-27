@@ -14,7 +14,7 @@ terraform {
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "4.52.7"
+      version = "4.52.12"
     }
     vercel = {
       source  = "vercel/vercel"
